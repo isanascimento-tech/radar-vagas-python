@@ -1,0 +1,4 @@
+.env
+vagas_radar.xlsx
+__pycache__/
+*.pyc
